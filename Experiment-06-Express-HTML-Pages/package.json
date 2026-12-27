@@ -1,0 +1,13 @@
+{
+  "name": "experiment-06-express-html-pages",
+  "version": "1.0.0",
+  "description": "Express server serving separate HTML pages",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
